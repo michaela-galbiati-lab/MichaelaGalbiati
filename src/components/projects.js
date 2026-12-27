@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect, useMemo, useCallback } from "react";
-import { FiArrowUpRight, FiSearch, FiCode, FiArrowLeft, FiArrowRight, FiGrid, FiColumns, FiLayers, FiBookOpen, FiShoppingBag, FiMap, FiPenTool, FiCpu, FiActivity, FiFileText } from "react-icons/fi";
+import { FiArrowUpRight, FiSearch, FiCode, FiArrowLeft, FiArrowRight, FiGrid, FiColumns, FiLayers, FiBookOpen, FiShoppingBag, FiMap, FiPenTool, FiCpu, FiActivity, FiFileText, FiZap, FiGitBranch } from "react-icons/fi";
 import { useLocale } from "../i18n";
 
 // Legacy media paths are retained solely as historical source metadata. They are not imported, embedded, played or bundled.
@@ -31,6 +31,20 @@ export const projects = [
     description: "Laboratório de engenharia de prompts com comparação de versões e respostas, avaliação NLP por TF-IDF e cosseno, critérios auditáveis, cobertura, falhas críticas e exportação. Avalia respostas inseridas, sem gerar respostas de LLM.",
     technologies: "JavaScript · NLP · TF-IDF · Prompt Engineering · Testes",
     link: "https://promptbench-mg.vercel.app/",
+  },
+  {
+    id: 23,
+    title: "Neural Atlas",
+    description: "Laboratório interativo de aprendizado supervisionado com rede neural real treinada no navegador. Três distribuições sintéticas, ajuste de parâmetros, mapa de decisão, previsões, curva de perda, métricas de treino/teste e exportação JSON.",
+    technologies: "JavaScript · Redes neurais · Canvas · Testes",
+    link: "https://neural-atlas-mg.vercel.app/",
+  },
+  {
+    id: 24,
+    title: "GridShift",
+    description: "Jogo de estratégia e lógica: reconecte uma rede elétrica em três níveis, com geração reproduzível, busca DFS/BFS, dicas, desfazer jogadas e recordes locais.",
+    technologies: "JavaScript · DFS/BFS · LocalStorage · Testes",
+    link: "https://gridshift-game-mg.vercel.app/",
   },
   {
     id: 16,
@@ -180,6 +194,9 @@ export const projects = [
 // Each project stays linked to its existing deployment. New verified deployments
 // can be added to projects with a unique ID and a corresponding metadata entry.
 export const projectMeta = {
+  23: { group: "ai", tone: "neural", es: "Laboratorio interactivo de aprendizaje supervisado con una red neuronal real entrenada en el navegador. Tres distribuciones sintéticas, ajuste de parámetros, mapa de decisión, predicciones, curva de pérdida, métricas de entrenamiento/prueba y exportación JSON." },
+  24: { group: "games", tone: "game", es: "Juego de estrategia y lógica: reconecta una red eléctrica en tres niveles, con generación reproducible, búsqueda DFS/BFS, pistas, deshacer movimientos y récords locales." },
+
   20: { group: "ai", tone: "document", es: "Inteligencia documental con clasificación NLP supervisada mediante Naive Bayes, extracción trazable de campos, validación de discrepancias, revisión humana y exportación CSV/JSON. Modelo local entrenado y evaluado con ejemplos sintéticos." },
   21: { group: "ai", tone: "predictive", es: "Observabilidad predictiva con regresión temporal OLS y detección de anomalías mediante MAD, validación cronológica, alertas explicables, revisión humana y exportación CSV, con telemetría sintética." },
   22: { group: "ai", tone: "evaluation", es: "Laboratorio de ingeniería de prompts con comparación de versiones y respuestas, evaluación NLP mediante TF-IDF y coseno, criterios auditables, cobertura, fallos críticos y exportación. Evalúa respuestas introducidas sin generar respuestas de un LLM." },
@@ -242,9 +259,9 @@ export default function Projects() {
     const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     node.scrollTo({ left: target, behavior: reduce ? "auto" : "smooth" });
   };
-  const tones = { editorial: FiBookOpen, commerce: FiShoppingBag, travel: FiMap, creative: FiPenTool, systems: FiLayers, document: FiFileText, predictive: FiActivity, evaluation: FiCpu };
+  const tones = { editorial: FiBookOpen, commerce: FiShoppingBag, travel: FiMap, creative: FiPenTool, systems: FiLayers, document: FiFileText, predictive: FiActivity, evaluation: FiCpu, neural: FiGitBranch, game: FiZap };
 
-  const filters = ["all", "ai", "systems", "web", "commerce", "creative"];
+  const filters = ["all", "ai", "games", "systems", "web", "commerce", "creative"];
   const visible = useMemo(() => projects.map(project => localProject(project, language)).filter(project =>
     (filter === "all" || project.group === filter) &&
     normalizeSearch([project.title, project.description, project.technologies, t[project.group]].join(" ")).includes(normalizeSearch(query))
@@ -293,7 +310,7 @@ export default function Projects() {
               {project.id !== 8 && <span className="project-authorship">Michaela Galbiati</span>}
               <h3>{project.title}</h3>
               <p lang={project.descriptionLang}>{project.description}</p>
-              {project.technologies && <div className="tech-line">{project.technologies.replace("Testes", language === "es" ? "Pruebas" : "Testes")}</div>}
+              {project.technologies && <div className="tech-line">{project.technologies.replace("Testes", language === "es" ? "Pruebas" : "Testes").replace("Redes neurais", language === "es" ? "Redes neuronales" : "Redes neurais")}</div>}
               <div className="project-actions">
                 <a href={project.link} target="_blank" rel="noopener noreferrer">{t.visit}<FiArrowUpRight aria-hidden="true" /></a>
                 {project.code && <a href={project.code} target="_blank" rel="noopener noreferrer"><FiCode aria-hidden="true" />{t.source}</a>}
