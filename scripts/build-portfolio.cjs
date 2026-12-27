@@ -15,7 +15,7 @@ if (result.status !== 0) {
   fs.rmSync(dist, { recursive: true, force: true });
   process.exit(result.status ?? 1);
 }
-const root = new Set(["index.html", "asset-manifest.json", "mg-logo.svg", "static"]);
+const root = new Set(["index.html", "asset-manifest.json", "mg-logo.svg", "favicon.png", "static"]);
 for (const entry of fs.readdirSync(dist)) {
   if (!root.has(entry)) fs.rmSync(path.join(dist, entry), { recursive: true, force: true });
 }
@@ -24,7 +24,7 @@ function verify(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, entry.name);
     if (entry.isDirectory()) verify(p);
-    else if (!/\.(js|css|html|json|txt)$/i.test(entry.name) && !photos.test(entry.name) && entry.name !== "mg-logo.svg") {
+    else if (!/\.(js|css|html|json|txt)$/i.test(entry.name) && !photos.test(entry.name) && entry.name !== "mg-logo.svg" && entry.name !== "favicon.png") {
       fs.rmSync(dist, { recursive: true, force: true });
       throw new Error("Unexpected asset in portfolio output: " + entry.name);
     }
