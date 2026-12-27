@@ -54,7 +54,7 @@ test("project filter/search, link preservation and original ICR3 data", () => {
   fireEvent.click(screen.getByRole("button", { name: "Español" }));
   expect(screen.getByText("1 proyecto encontrado")).toBeInTheDocument();
   expect(screen.getByLabelText("Buscar proyectos")).toHaveValue("marquei");
-  expect(screen.getByRole("link", { name: "Abrir proyecto" })).toHaveAttribute("href", "https://marquei-demo.vercel.app/");
+  expect(screen.getByRole("link", { name: "Abrir proyecto" })).toHaveAttribute("href", "https://marquei-dev.vercel.app/");
   fireEvent.change(screen.getByLabelText("Buscar proyectos"), { target: { value: "ninguna coincidencia" } });
   expect(screen.getByText(/No se encontraron proyectos/)).toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "Limpiar filtros" }));
