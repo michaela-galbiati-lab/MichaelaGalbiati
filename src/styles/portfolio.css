@@ -396,3 +396,7 @@ p { overflow-wrap: break-word; }
 .project-cover.tone-document { background:linear-gradient(132deg,#0c284a,#21639a); color:#fff; }
 .project-cover.tone-predictive { background:linear-gradient(132deg,#132e39,#087d76); color:#fff; }
 .project-cover.tone-evaluation { background:linear-gradient(132deg,#28164c,#795ad4); color:#fff; }
+
+/* New interactive project covers */
+.project-cover.tone-neural { background:linear-gradient(132deg,#0d323b,#166963); color:#fff; }
+.project-cover.tone-game { background:linear-gradient(132deg,#292341,#a36018); color:#fff; }
