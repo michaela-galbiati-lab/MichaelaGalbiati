@@ -115,7 +115,7 @@ export const projects = [
     description:
       "Agenda full stack para serviços, com reserva, histórico do cliente, calendário profissional e painel gerencial semanal. Autenticação por perfil, Vue 3, NestJS, PostgreSQL e Prisma.",
     technologies: "Vue 3 · NestJS · PostgreSQL",
-    link: "https://marquei-demo.vercel.app/",
+    link: "https://marquei-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/Marquei",
   },
   {
@@ -125,7 +125,7 @@ export const projects = [
       "Mirai Insights: revista tecnológica com oito artigos referenciados em quatro frentes de atuação da mirAI. Busca, filtros, leitura e biblioteca de salvos; identidade azul da empresa.",
     video: blogDeepbit,
     technologies: "HTML · CSS · JavaScript",
-    link: "https://blog-teste-beta.vercel.app/",
+    link: "https://mirai-insights-dev.vercel.app/",
   },
   {
     id: 2,
@@ -153,7 +153,7 @@ export const projects = [
       "E-commerce full stack demonstrativo com 15 modelos, filtros, guia de tamanhos e sacola. API Node.js, PostgreSQL Neon, estoque transacional e pedidos persistentes por sessão anônima, sem cobrança real.",
     video: sneakerLab,
     technologies: "React · Node.js · PostgreSQL · Neon",
-    link: "https://solea-mg-dev.vercel.app/",
+    link: "https://solea-store-dev.vercel.app/",
   },
   {
     id: 5,
@@ -179,7 +179,7 @@ export const projects = [
     description:
       "Identidade corporativa e plataforma de IA empresarial proposta: marketing, produto, UX, dados, ciclo de projetos, processos e recursos. Diagnóstico interativo de cenários, cálculo de esforço e proposta exportável. Aplicações em logística, educação e saúde; diagnóstico baseado em regras, com blog independente.",
     technologies: "HTML · CSS · JavaScript · Testes",
-    link: "https://new-tau-taupe.vercel.app/",
+    link: "https://mirai-tech.vercel.app/",
   },
   {
     id: 8,
