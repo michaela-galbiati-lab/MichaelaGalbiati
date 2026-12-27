@@ -16,35 +16,35 @@ export const projects = [
     title: "DocuSense",
     description: "Inteligência documental com classificação NLP supervisionada por Naive Bayes, extração rastreável de campos, validação de divergências, revisão humana e exportação CSV/JSON. Modelo local treinado e avaliado com exemplos sintéticos.",
     technologies: "JavaScript · NLP · Naive Bayes · Testes",
-    link: "https://docusense-mg.vercel.app/",
+    link: "https://docusense-dev.vercel.app/",
   },
   {
     id: 21,
     title: "OpsPulse AI",
     description: "Observabilidade preditiva com regressão temporal OLS e detecção de anomalias por MAD, validação cronológica, alertas explicáveis, revisão humana e exportação CSV, com telemetria sintética.",
     technologies: "JavaScript · Machine Learning · Estatística · Testes",
-    link: "https://opspulse-ai-mg.vercel.app/",
+    link: "https://opspulse-ai-dev.vercel.app/",
   },
   {
     id: 22,
     title: "PromptBench",
     description: "Laboratório de engenharia de prompts com comparação de versões e respostas, avaliação NLP por TF-IDF e cosseno, critérios auditáveis, cobertura, falhas críticas e exportação. Avalia respostas inseridas, sem gerar respostas de LLM.",
     technologies: "JavaScript · NLP · TF-IDF · Prompt Engineering · Testes",
-    link: "https://promptbench-mg.vercel.app/",
+    link: "https://promptbench-dev.vercel.app/",
   },
   {
     id: 23,
     title: "Neural Atlas",
     description: "Laboratório interativo de aprendizado supervisionado com rede neural real treinada no navegador. Três distribuições sintéticas, ajuste de parâmetros, mapa de decisão, previsões, curva de perda, métricas de treino/teste e exportação JSON.",
     technologies: "JavaScript · Redes neurais · Canvas · Testes",
-    link: "https://neural-atlas-mg.vercel.app/",
+    link: "https://neural-atlas-dev.vercel.app/",
   },
   {
     id: 24,
     title: "GridShift",
     description: "Jogo de estratégia e lógica: reconecte uma rede elétrica em três níveis, com geração reproduzível, busca DFS/BFS, dicas, desfazer jogadas e recordes locais.",
     technologies: "JavaScript · DFS/BFS · LocalStorage · Testes",
-    link: "https://gridshift-game-mg.vercel.app/",
+    link: "https://gridshift-dev.vercel.app/",
   },
   {
     id: 16,
@@ -52,7 +52,7 @@ export const projects = [
     description:
       "Sistema demonstrativo de controle de estoque com sete páginas, catálogo, cadastro, entradas e saídas, histórico de movimentos e relatórios CSV. Dados fictícios e operações locais.",
     technologies: "React · JavaScript · CSS · Testes",
-    link: "https://mstar-inventory-demo.vercel.app/",
+    link: "https://mstar-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/Mstar-React",
   },
   {
@@ -61,7 +61,7 @@ export const projects = [
     description:
       "Revista digital de microbiologia com 18 artigos referenciados, oito temas, atlas e galeria de cinco micrografias reais com ampliação em modal. Busca, filtros e progresso de leitura.",
     technologies: "Python · HTML · CSS · JavaScript",
-    link: "https://microblog-portfolio.vercel.app/",
+    link: "https://microblog-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/MicroBlog",
   },
   {
@@ -70,7 +70,7 @@ export const projects = [
     description:
       "Estúdio experimental com 20 páginas e 12 estudos autorais de design, de embalagens a interfaces e motion. Experimentos de cor, forma e movimento, comparação de amostras e modais de ampliação.",
     technologies: "Python · HTML · CSS · JavaScript",
-    link: "https://studio-now-portfolio.vercel.app/",
+    link: "https://studio-now-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/Now",
   },
   {
@@ -79,7 +79,7 @@ export const projects = [
     description:
       "Revista digital e CMS Django com 12 artigos referenciados, 12 ilustrações originais, citações atribuídas, carrossel de destaques e animações tipográficas. Busca, categorias, arquivo e administração autenticada local.",
     technologies: "Python · Django · SQLite · WSGI",
-    link: "https://editorial-django-portfolio.vercel.app/",
+    link: "https://editorial-django-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/Django",
   },
   {
@@ -88,7 +88,7 @@ export const projects = [
     description:
       "Guia turístico com 18 páginas, 12 destinos, oito cenários de viagem, carrossel e comparação. Simula orçamento por categoria, viajantes, roteiro diário e exportação TXT. Hipóteses editáveis, sem reservas.",
     technologies: "HTML · CSS · JavaScript",
-    link: "https://mkgotrip-portfolio.vercel.app/",
+    link: "https://mkgotrip-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/MKGoTrip",
   },
   {
@@ -97,7 +97,7 @@ export const projects = [
     description:
       "Showroom premium de interiores com quatro estilos, três ambientes interativos e 33 acabamentos com filtros e ampliação. Configurador, carrinho e acompanhamento de pedidos demonstrativos.",
     technologies: "Vue 3 · JavaScript · LocalStorage",
-    link: "https://mkstore-portfolio.vercel.app/",
+    link: "https://mkstore-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/MKStore",
   },
   {
@@ -106,7 +106,7 @@ export const projects = [
     description:
       "The Season Edit: quatro edições com identidade sazonal, 116 looks com imagens conceituais exclusivas, atelier interativo, 12 lookbooks e favoritos locais.",
     technologies: "Angular · TypeScript · Jasmine/Karma",
-    link: "https://imoda-portfolio.vercel.app/",
+    link: "https://imoda-dev.vercel.app/",
     code: "https://github.com/Michaela-Galbiati/IModa",
   },
   {
@@ -133,7 +133,7 @@ export const projects = [
     description:
       "Planejador pet-friendly em React com dez rotas, quatro cidades reais, cinco fotos documentais licenciadas e fontes municipais. Roteiros ilustrativos, comparação, simulador multipet, checklist e exportação TXT; sem reservas.",
     technologies: "React · JavaScript · CSS · Jest",
-    link: "https://trip-green-zeta.vercel.app/",
+    link: "https://patas-pelo-brasil-dev.vercel.app/",
   },
   {
     id: 3,
@@ -142,8 +142,8 @@ export const projects = [
       "Dossiê conceitual de pesquisa com 14 rotas, menu lateral, contexto científico, quatro marcos, simulador de orçamento para pesquisa, comparação interativa e exportação TXT. Versão estática mantida como alternativa.",
     video: labAromas,
     technologies: "React · CSS · JavaScript · Testes",
-    link: "https://industrial-ecru.vercel.app/",
-    alternateLink: "https://microarome-portfolio.vercel.app/",
+    link: "https://microaroma-dev.vercel.app/",
+    alternateLink: "https://microaroma-static-dev.vercel.app/",
     alternateCode: "https://github.com/Michaela-Galbiati/MicroArome",
   },
   {
@@ -153,7 +153,7 @@ export const projects = [
       "E-commerce full stack demonstrativo com 15 modelos, filtros, guia de tamanhos e sacola. API Node.js, PostgreSQL Neon, estoque transacional e pedidos persistentes por sessão anônima, sem cobrança real.",
     video: sneakerLab,
     technologies: "React · Node.js · PostgreSQL · Neon",
-    link: "https://tenis-one.vercel.app/",
+    link: "https://solea-mg-dev.vercel.app/",
   },
   {
     id: 5,
@@ -162,7 +162,7 @@ export const projects = [
       "Portal cultural de psicanálise e liberdade de consciência com oito ensaios originais, referências sobre Freud, Lacan e Jung, bibliografia real, e uma coleção editorial fictícia de seis obras. Busca e guias; sem atendimento clínico.",
     video: portfolioJuridico,
     technologies: "React · CSS · JavaScript · Testes",
-    link: "https://teste-landing-pages.vercel.app/",
+    link: "https://casa-do-sentido-dev.vercel.app/",
   },
   {
     id: 6,
@@ -171,7 +171,7 @@ export const projects = [
       "Estúdio criativo com oito serviços, dez estudos autorais e portal demonstrativo do cliente: briefing ampliado, comparação de três propostas, acompanhamento, mensagens e exportação de rascunho. Operações locais.",
     video: studioMGD,
     technologies: "React · JavaScript · LocalStorage",
-    link: "https://studio-gyy6.vercel.app/",
+    link: "https://vibe-studio-dev.vercel.app/",
   },
   {
     id: 7,

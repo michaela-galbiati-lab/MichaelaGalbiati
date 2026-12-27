@@ -218,11 +218,11 @@ test("interactive projects have working published links and localized filters", 
   render(<App />);
   fireEvent.click(screen.getByRole("button", {name:"Inteligência artificial"}));
   const lab = screen.getByRole("heading", {name:"Neural Atlas"}).closest("article");
-  expect(within(lab).getByRole("link", {name:/Acessar projeto/})).toHaveAttribute("href", "https://neural-atlas-mg.vercel.app/");
+  expect(within(lab).getByRole("link", {name:/Acessar projeto/})).toHaveAttribute("href", "https://neural-atlas-dev.vercel.app/");
   expect(screen.queryByRole("heading", {name:"GridShift"})).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", {name:"Jogos"}));
   const game = screen.getByRole("heading", {name:"GridShift"}).closest("article");
-  expect(within(game).getByRole("link", {name:/Acessar projeto/})).toHaveAttribute("href", "https://gridshift-game-mg.vercel.app/");
+  expect(within(game).getByRole("link", {name:/Acessar projeto/})).toHaveAttribute("href", "https://gridshift-dev.vercel.app/");
   expect(within(game).getByText(/Jogo de estratégia e lógica/)).toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", {name:"Español"}));
   expect(screen.getByRole("button", {name:"Juegos"})).toHaveAttribute("aria-pressed", "true");
